@@ -17,7 +17,7 @@ Full-stack engineer obsessed with developer experience and clean abstractions. I
 | 🚀 **Building** | an open-source CLI tool for API mocking |
 | 📚 **Learning** | Rust and eBPF internals |
 | 💬 **Ask me about** | Node.js, system design, open source |
-| 📫 **Reach me** | alex@example.dev |
+| 📫 **Reach me** | ganzatuyisengeeric@gmail.com |
 
 <br>
 
@@ -30,13 +30,13 @@ Full-stack engineer obsessed with developer experience and clean abstractions. I
 ## 📊 GitHub Stats
 
 <!-- <p align="center"> -->
-  ![GitHub stats](https://github-readme-stats.vercel.app/api?username=alexj-dev&show_icons=true&hide_border=true&count_private=true&theme=tokyonight)
+  ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ganza-e&show_icons=true&hide_border=true&count_private=true&theme=tokyonight)
   <br/>
-  ![Streak](https://github-readme-streak-stats.herokuapp.com?user=alexj-dev&hide_border=true&theme=tokyonight)
+  ![Streak](https://github-readme-streak-stats.herokuapp.com?user=Ganza-e&hide_border=true&theme=tokyonight)
 <!-- </p> -->
 
 <!-- <p align="center"> -->
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alexj-dev&layout=compact&hide_border=true&theme=tokyonight)
+  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ganza-e&layout=compact&hide_border=true&theme=tokyonight)
 <!-- </p> -->
 
 <br>
