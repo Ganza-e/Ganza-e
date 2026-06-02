@@ -4,7 +4,7 @@
 
 ---
 
-## 👋 Hi, Ganza
+## 👋 Hi, I'M Ganza
 
 Full-stack engineer obsessed with developer experience and clean abstractions. I turn coffee into distributed systems and open-source libraries.
 
